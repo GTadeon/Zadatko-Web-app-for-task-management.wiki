@@ -2,3 +2,22 @@ Web app I made in ASP.NET MVC (C#) that allows you to easy manage your everyday 
 
 SCREENSHOTS:
 
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Capture.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Capture2.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Capture4.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Homepage.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Login%20page.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/Register%20page.PNG)
+
+![](https://github.com/GTadeon/Zadatko-Web-app-for-task-management/blob/master/screnshots/page%20info.PNG)
+
+
+
+
+
+
